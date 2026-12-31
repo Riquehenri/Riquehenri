@@ -30,9 +30,9 @@ Estudante de Engenharia de Software na PUCPR (7º período em 2027) e estagiári
 
 <div align="center">
 
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Riquehenri&show_icons=true&theme=dracula&count_private=true&hide_title=true"/>
+  <img height="160em" src="https://github-stats-extended.vercel.app/api?username=Riquehenri&show_icons=true&theme=dracula&count_private=true&hide_title=true"/>
 
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Riquehenri&layout=compact&theme=dracula&hide_title=true"/>
+  <img height="160em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Riquehenri&layout=compact&theme=dracula&hide_title=true"/>
 
 </div>
 
